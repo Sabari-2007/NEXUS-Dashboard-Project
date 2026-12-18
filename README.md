@@ -2,6 +2,8 @@
 
 A compact service-operations dashboard for exploring the supplied daily usage data. It provides a REST API, three KPIs, daily trends, a sortable service comparison and transparent data-quality reporting.
 
+**Live dashboard** — [https://nexus-dashboard-9tih.onrender.com/](https://nexus-dashboard-9tih.onrender.com/)
+
 ## Architecture
 
 - **Data** — `data/service-usage.json` is an unchanged copy of the supplied source.
@@ -14,14 +16,13 @@ No database or authentication is required. Node.js 20.19+ or 22.12+ and npm are 
 
 ## Install and run
 
-From the project directory, run
+From the project directory, run this single command in CMD or a terminal
 
 ```sh
-npm install
-npm run dev
+npm install && npm run dev
 ```
 
-Open **http://127.0.0.1:5173**. Set the `PORT` environment variable to use a different port. The server binds to the local loopback interface.
+Open the local URL printed in the terminal. Set the `PORT` environment variable to use a different port.
 
 For a production build
 
