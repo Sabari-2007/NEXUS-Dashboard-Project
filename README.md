@@ -30,6 +30,14 @@ npm run build
 npm start
 ```
 
+## Deploy on Render
+
+The included `render.yaml` defines a free Node web service. In Render, create a Blueprint from this repository and deploy it. Render supplies the port automatically. The resulting public URL serves both the dashboard and API.
+
+Alternatively, create a Web Service with build command `npm ci && npm run build` and start command `npm start`, using the Free instance type.
+
+Free instances can spin down when idle, so the first visit may take about a minute.
+
 ## API
 
 | Endpoint | Description |
